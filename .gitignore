@@ -1,0 +1,8 @@
+__pycache__/
+.DS_Store
+state/
+reports/
+*.json
+*.log
+*.atrace
+*.apk
